@@ -1,0 +1,540 @@
+#case {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto 176px;
+  padding-top: 240px;
+  padding-right: 20px;
+  padding-left: 20px;
+
+  @include ultra-screen {
+    padding: 240px 0 0;
+  }
+
+  @include medium-screen {
+    padding-top: 110px;
+    margin: 0 auto 81px;
+  }
+
+  .case-detail {
+    max-width: 928px;
+    margin: 0 auto;
+  }
+
+  .case-title {
+    font-family: Hiragino Kaku Gothic Pro;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 48px;
+    letter-spacing: 0.05em;
+    text-align: left;
+
+    @include medium-screen {
+      font-family: Hiragino Kaku Gothic Pro;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 33px;
+      letter-spacing: 0.05em;
+      text-align: left;
+    }
+
+  }
+
+  .case-thumbnail {
+    margin-top: 30px;
+    width: 100%;
+    @include medium-screen {
+      margin-top: 20px;
+
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .case-info {
+    background: #EFF0F3;
+    margin-top: 60px;
+    padding: 41px 37px;
+    strong {
+      font-weight: 600;
+    }
+    @include medium-screen {
+      padding: 18px 14px;
+      margin-top: 15px;
+    }
+
+    .case-info-item {
+      display: flex;
+      align-items: start;
+      gap: 98px;
+      width: 100%;
+      margin-bottom: 24px;
+
+      @include medium-screen {
+        display: block;
+      }
+      &__title {
+        max-width: 125px;
+        width: 100%;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        letter-spacing: 0.03em;
+        text-align: left;
+
+        @include medium-screen {
+          font-family: Hiragino Sans;
+          font-size: 14px;
+          font-weight: 600;
+          line-height: 21px;
+          letter-spacing: 0.01em;
+          text-align: left;
+        }
+
+      }
+
+      &__content {
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 28px;
+        letter-spacing: 0.01em;
+        text-align: left;
+
+        @include medium-screen {
+          //styleName: jp/sp-body;
+          font-family: Hiragino Kaku Gothic Pro;
+          font-size: 14px;
+          font-weight: 300;
+          line-height: 21px;
+          letter-spacing: 0.05em;
+        }
+      }
+    }
+  }
+
+  .case-content {
+    margin-top: 90px;
+    padding: 0 65px;
+    strong {
+      font-weight: 600;
+    }
+    @include medium-screen {
+      margin-top: 32px;
+      padding: 0;
+    }
+
+    .case-content-title {
+      font-family: Hiragino Kaku Gothic Pro;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 48px;
+      letter-spacing: 0.05em;
+      text-align: left;
+      border-bottom: 1px solid #D9DCE3;
+      @include medium-screen {
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 40px;
+        letter-spacing: 0.05em;
+        text-align: left;
+
+      }
+    }
+
+    .case-content-main {
+      margin-top: 20px;
+
+      h1 {
+        // styleName: jp/h1;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 48px;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+
+      h2 {
+        // styleName: jp/h2;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 36px;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+
+      h3 {
+        // styleName: jp/h3;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 31.5px;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+
+      h4 {
+        // styleName: jp/h4;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 28px;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+
+      h5 {
+        // styleName: jp/h5;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 24px;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+
+      h6 {
+        // styleName: jp/h6;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 20px;
+        letter-spacing: 0.05em;
+        text-align: left;
+      }
+
+      p, span {
+        margin: 0;
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 16px;
+        font-weight: 300;
+        line-height: 28px;
+        letter-spacing: 0.05em;
+        text-align: left;
+
+        @include medium-screen {
+          font-family: Hiragino Sans;
+          font-size: 16px;
+          font-weight: 300;
+          line-height: 28px;
+          letter-spacing: 0.05em;
+        }
+      }
+
+      a {
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 24.5px;
+        letter-spacing: 0.05em;
+        text-align: left;
+        color: #E45D3E;
+
+        @include medium-screen {
+          font-family: Hiragino Kaku Gothic Pro;
+          font-size: 14px;
+          font-weight: 300;
+          line-height: 24.5px;
+          letter-spacing: 0.05em;
+          text-align: left;
+
+        }
+      }
+    }
+  }
+  .divider {
+    border-top: 1px solid #D9D9D9;
+  }
+  .case-latest {
+    margin-top: 114px;
+
+    .title {
+      margin-bottom: 30px;
+
+      h3 {
+        font-family: "Helvetica Now Display", sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        color: var(--color-text-primary);
+        margin-bottom: 0;
+      }
+
+      span {
+        font-family: "Hiragino Sans", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--color-text-second);
+      }
+    }
+
+    .swiper-container.swiper-case {
+      width: 100%;
+      overflow: hidden;
+      margin-bottom: 50px;
+      font-family: "Hiragino Sans", sans-serif;
+
+      .swiper-wrapper {
+        display: flex;
+
+        .swiper-slide {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-size: 24px;
+          width: 400px;
+          color: var(--color-text-primary);
+          margin-right: 20px;
+          flex-shrink: 0;
+          &:hover {
+            .text-item-title {
+              a {
+                color: var(--color-btn);
+              }
+            }
+          }
+          &:last-child {
+            margin-right: 0;
+          }
+
+          img {
+            width: 100%;
+            height: 248px;
+            object-fit: cover;
+            margin-bottom: 24px;
+          }
+
+          .text-item-title {
+            font-size: 19px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 12px;
+            a {
+              color: var(--color-text-primary);
+              display: -webkit-box;
+              -webkit-line-clamp: 3;
+              -webkit-box-orient: vertical;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              height: 80px;
+            }
+          }
+
+          .wrap-info {
+            display: flex;
+            align-items: center;
+            gap: 10px !important;
+            gap: var(--color-text-primary);
+            font-size: 14px;
+            span {
+              display: -webkit-box;
+              -webkit-line-clamp: 1;
+              -webkit-box-orient: vertical;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              max-height: 25px;
+            }
+          }
+        }
+
+      }
+    }
+
+    .footer-slide {
+      display: flex;
+      justify-content: space-between;
+      padding-right: 128px;
+      font-family: "Helvetica Now Text", sans-serif;
+
+      .wrap-button {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding-top: 20px;
+
+        .swiper-button {
+          display: block;
+          padding: 0;
+          background: none;
+          border: none;
+          position: initial;
+
+          &.swiper-button-disabled {
+            path {
+              stroke: #D9DCE3;
+            }
+          }
+
+          &::after {
+            content: none;
+          }
+        }
+      }
+
+      .wrap-view-more {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+
+        a {
+          display: flex;
+          gap: 22px;
+          align-items: center;
+          span {
+            font-family: "Helvetica Now Text", sans-serif;
+            z-index: 10;
+            font-size: 14px;
+            font-weight: 700;
+            color: #222222;
+          }
+        }
+
+      }
+    }
+
+
+
+    @include very-large-screen {
+      padding-left: 80px;
+
+      .footer-slide {
+        padding-right: 80px;
+      }
+    }
+
+    @include large-screen {
+      padding-left: 60px;
+
+      .title {
+        h3 {
+          font-size: 40px;
+        }
+      }
+
+      .footer-slide {
+        padding-right: 60px;
+      }
+    }
+
+    @include medium-screen {
+      padding-left: 0px;
+      margin-top: 60px;
+
+      .title {
+        margin-bottom: 24px;
+
+        h3 {
+          font-size: 28px;
+        }
+      }
+
+      .swiper-container.swiper-case {
+        width: 100%;
+        overflow: hidden;
+        margin-bottom: 50px;
+        font-family: "Hiragino Sans", sans-serif;
+
+        .swiper-wrapper {
+          display: flex;
+
+          .swiper-slide {
+            width: 286px;
+
+            img {
+              height: 190px;
+              margin-bottom: 18px;
+            }
+
+            .text-item-title {
+              font-size: 14px;
+              font-weight: 600;
+              margin-bottom: 12px;
+            }
+
+            .wrap-info {
+              font-size: 10px;
+
+            }
+          }
+
+        }
+      }
+
+      .footer-slide {
+        padding-right: 32px;
+      }
+    }
+
+    @include small-screen {
+      padding-left: 18px;
+
+      .footer-slide {
+        padding-right: 18px;
+      }
+    }
+  }
+
+  .contact {
+    margin-top: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 128px;
+
+    @include medium-screen {
+      margin-top: 81px;
+      margin-bottom: 60px;
+    }
+
+    p {
+      color: #000;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 2;
+      letter-spacing: 1px;
+      margin-bottom: 0;
+
+      @include medium-screen {
+        font-family: Hiragino Sans;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 21px;
+        letter-spacing: 0.01em;
+        text-align: center;
+
+      }
+    }
+
+    a {
+      font-family: "Hiragino Sans", sans-serif;
+      margin-top: 28px;
+      width: 400px;
+      height: 80px;
+      background-color: var(--color-btn);
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 300;
+      border-radius: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      @include medium-screen {
+        font-family: Hiragino Kaku Gothic Pro;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 21px;
+        letter-spacing: 0.05em;
+        text-align: left;
+        width: 271px;
+        height: 54px;
+      }
+    }
+  }
+
+}

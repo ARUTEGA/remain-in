@@ -1,0 +1,264 @@
+:root {
+  --header-height: 4rem;
+  --header-height-minus: -4rem;
+  --img-radius: 3px;
+  --easeTheme: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --easeOutTheme: cubic-bezier(0.75, 0.6, 0.2, 1);
+  --fadeInDuration: 1.5s;
+  --fadeInDelay: 0.2s;
+  --color-btn: #E45D3E;
+  --color-text-primary: #222222;
+  --color-text-second: #111111;
+  --color-text-light: #D9DCE3;
+  --color-text-light-2: #A2A2A2;
+  --transition: all 0.2s linear;
+}
+
+@media screen and (min-width: 1024px) {
+  :root {
+    --header-height: 11.25rem;
+    --header-height-minus: -11.25rem;
+    --img-radius: 4px;
+  }
+  :root .is-nav-open,
+  :root .is-scrolled {
+    --header-height: 6.25rem;
+    --header-height-minus: -6.25rem;
+  }
+}
+
+html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, abbr, address, cite, code, del, dfn, em, img, ins, kbd, q, samp, small, strong, sub, sup, var, b, i, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, figcaption, figure, footer, header, hgroup, menu, nav, section, summary, time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+}
+/*----------------------------------------------------
+	コンテナ
+----------------------------------------------------*/
+.l-container {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1440px;
+}
+@media screen and (max-width: 640px) {
+  .l-container {
+    padding-left: 5.3333333333vw;
+    padding-right: 5.3333333333vw;
+  }
+}
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+  .l-container {
+    padding-left: 10.6666666667vw;
+    padding-right: 10.6666666667vw;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .l-container {
+    padding-left: 4.4444444444vw;
+    padding-right: 4.4444444444vw;
+  }
+}
+@media screen and (min-width: 1441px) {
+  .l-container {
+    padding-left: 64px;
+    padding-right: 64px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .l-container--12 {
+    padding-left: 8.8888888889vw;
+    padding-right: 8.8888888889vw;
+  }
+}
+@media screen and (min-width: 1441px) {
+  .l-container--12 {
+    padding-left: 8rem;
+    padding-right: 8rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .l-container--10 {
+    padding-left: 11.1111111111vw;
+    padding-right: 11.1111111111vw;
+  }
+}
+@media screen and (min-width: 1441px) {
+  .l-container--10 {
+    padding-left: 10rem;
+    padding-right: 10rem;
+  }
+}
+
+// Breakpoints
+
+// Thiết bị nhỏ (smartphone, dọc)
+@mixin small-screen {
+  @media only screen and (max-width: 479px) {
+    @content;
+  }
+}
+
+// Thiết bị trung bình (tablet, smartphone ngang)
+@mixin medium-screen {
+  @media (max-width: 767px) {
+    @content;
+  }
+}
+
+// Thiết bị lớn (tablet ngang, laptop nhỏ)
+@mixin large-screen {
+  @media (max-width: 1023px) {
+    @content;
+  }
+}
+
+// Thiết bị rất lớn (laptop, desktop)
+@mixin very-large-screen {
+  @media (max-width: 1279px) {
+    @content;
+  }
+}
+
+// Màn hình lớn hơn (2K, 4K)
+@mixin ultra-screen {
+  @media (min-width: 1280px) {
+    @content;
+  }
+}
+
+@function size($number, $windowWidth: 1920) {
+  $result: 100 * $number / $windowWidth;
+  @return $result * 1vw;
+}
+
+@-webkit-keyframes textGradient {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+@keyframes textGradient {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+@-webkit-keyframes textGradientDrawer {
+  from {
+    background-position: 80% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+@keyframes textGradientDrawer {
+  from {
+    background-position: 80% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+
+@-webkit-keyframes headerShow {
+  from {
+    -webkit-transform: translate3d(0, var(--header-height-minus), 0);
+    transform: translate3d(0, var(--header-height-minus), 0);
+  }
+  to {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes headerShow {
+  from {
+    -webkit-transform: translate3d(0, var(--header-height-minus), 0);
+    transform: translate3d(0, var(--header-height-minus), 0);
+  }
+  to {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+@-webkit-keyframes headerHide {
+  from {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    -webkit-transform: translate3d(0, var(--header-height-minus), 0);
+    transform: translate3d(0, var(--header-height-minus), 0);
+  }
+}
+@keyframes headerHide {
+  from {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    -webkit-transform: translate3d(0, var(--header-height-minus), 0);
+    transform: translate3d(0, var(--header-height-minus), 0);
+  }
+}
+
+@keyframes topBusinessTypeSP {
+  from {
+    -webkit-mask-position: left top;
+    mask-position: left top;
+  }
+  to {
+    -webkit-mask-position: left -70rem top;
+    mask-position: left -70rem top;
+  }
+}
+@-webkit-keyframes topBusinessType {
+  from {
+    -webkit-mask-position: left top;
+    mask-position: left top;
+  }
+  to {
+    -webkit-mask-position: left -200rem top;
+    mask-position: left -200rem top;
+  }
+}
+@keyframes topBusinessType {
+  from {
+    -webkit-mask-position: left top;
+    mask-position: left top;
+  }
+  to {
+    -webkit-mask-position: left -200rem top;
+    mask-position: left -200rem top;
+  }
+}
+
+@keyframes loop-slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes loop-slide-vertical {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}

@@ -1,0 +1,49 @@
+/*----------------------------------------------------
+	p-contact
+----------------------------------------------------*/
+.p-contact {
+  padding: 8.75rem 0 7.5rem;
+}
+@media screen and (min-width: 1024px) {
+  .p-contact {
+    padding: 17.1875rem 0 10rem 0;
+  }
+}
+
+.p-contact-lead {
+  margin-top: 3.125rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(45, 50, 135, 0.1);
+}
+@media screen and (max-width: 1023px) {
+  .p-contact-lead p {
+    margin-right: -1.25rem;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .p-contact-lead {
+    margin-top: 3.4375rem;
+    padding-bottom: 2.5rem;
+  }
+}
+
+.p-contact-body {
+  padding: 2.875rem 0 0;
+}
+@media screen and (min-width: 1024px) {
+  .p-contact-body {
+    padding: 3.125rem 0rem 0 0;
+  }
+  .p-contact-body iframe {
+    max-width: none !important;
+  }
+}
+
+.p-contact-complete {
+  text-align: center;
+}
+.p-contact-complete p {
+  margin-bottom: 1.5rem;
+}
+
+/*::::::::::::::::::::::::::::::::::::::::::::::::::*/

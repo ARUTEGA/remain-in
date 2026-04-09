@@ -1,0 +1,207 @@
+@import "font";
+@import "mixin";
+
+@import "layouts/common";
+@import "layouts/header";
+@import "layouts/footer";
+@import "pages/home";
+@import "pages/marketing";
+@import "pages/cases";
+@import "pages/case";
+@import "pages/growth";
+@import "pages/vision";
+@import "pages/whoweare";
+@import "pages/recruite";
+@import "pages/news";
+@import "pages/contact";
+@import "pages/form";
+@import "pages/privacy";
+
+.wpcf7-response-output {
+  display: none;
+}
+
+form {
+  .error {
+    color: #E45E3E;
+  }
+  label.error {
+    font-size: 13px;
+  }
+
+  input.error {
+    border-color: #E45E3E!important;
+  }
+}
+
+/*----------------------------------------------------
+	c-heading
+----------------------------------------------------*/
+.c-heading-section {
+  line-height: 1.35;
+}
+.c-heading-section__en {
+  font-family: "Helvetica Now Display", "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro", "メイリオ", "Meiryo", sans-serif;
+  font-weight: bold;
+  font-size: 1.75rem;
+  letter-spacing: 0.05em;
+  color: #111;
+  text-transform: uppercase;
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-section__en {
+    font-size: 2.625rem;
+  }
+}
+
+.c-heading-section__ja {
+  margin-top: 0.125rem;
+  font-size: 0.625rem;
+  font-weight: bold;
+  letter-spacing: 0.03em;
+  color: #000;
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-section__ja {
+    margin-top: 0.125rem;
+    font-size: 0.75rem;
+  }
+}
+
+.c-heading-section--recruit .c-heading-section__en {
+  font-size: 1.25rem;
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-section--recruit .c-heading-section__en {
+    font-size: 2.9166666667vw;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-section--recruit .c-heading-section__ja {
+    font-size: 0.8333333333vw;
+  }
+}
+
+/*::::::::::::::::::::::::::::::::::::::::::::::::::*/
+.c-heading-page__title {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+.c-heading-page__title2 {
+  margin-top: 1.875rem;
+}
+.c-heading-page__title2 ._en {
+  font-family: "Helvetica Now Display", "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro", "メイリオ", "Meiryo", sans-serif;
+  font-weight: bold;
+  font-size: 2.625rem;
+  letter-spacing: 0.03em;
+}
+.c-heading-page__title2 ._ja {
+  margin-top: 0.3125rem;
+  font-size: 0.875rem;
+  font-weight: bold;
+  letter-spacing: 0.03em;
+  line-height: 1.8571428571;
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-page__title2 {
+    margin-top: 1.125rem;
+  }
+  .c-heading-page__title2 ._en {
+    font-size: 3.5rem;
+    letter-spacing: 0.05em;
+  }
+  .c-heading-page__title2 ._ja {
+    margin-top: 0.375rem;
+    font-size: 1.125rem;
+  }
+}
+
+.c-heading-page__ico {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  margin-right: 0.75rem;
+}
+.c-heading-page__ico svg {
+  width: 1.375rem;
+  height: auto;
+}
+.c-heading-page__en {
+  font-family: "Helvetica Now Display", "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro", "メイリオ", "Meiryo", sans-serif;
+  font-weight: bold;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-page__en {
+    font-size: 1.5rem;
+  }
+}
+
+.c-heading-page__lead {
+  margin-top: 1.25rem;
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+@media screen and (min-width: 1024px) {
+  .c-heading-page__lead {
+    margin-top: 3.125rem;
+    font-size: 2.625rem;
+    line-height: 1.4285714286;
+  }
+}
+
+/*::::::::::::::::::::::::::::::::::::::::::::::::::*/
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.loader {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  border: 5px solid #e45d3e;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  z-index: 9999;
+}
+
+.blurLoading {
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 9998;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+br.sp {
+  display: none;
+  @include medium-screen {
+    display: block;
+  }
+}
+
+a:hover {
+  color: #e45d3e;
+}
